@@ -1,0 +1,14 @@
+indent.log
+.settings/
+data/
+design_doc/
+docs/
+out/
+submission/
+target/
+.classpath
+.project
+HM10.pdf
+notes.md
+submission.zip
+*.csv
